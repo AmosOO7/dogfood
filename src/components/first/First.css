@@ -1,0 +1,153 @@
+.why-different {
+  background-color: #fff;
+  color: #161723;
+  text-align: center;
+  padding: 4rem 2rem;
+  font-family: "Inter", sans-serif;
+}
+
+.why-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #161723;
+  margin-bottom: 3rem;
+}
+
+.why-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.why-left,
+.why-right {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: left;
+  max-width: 280px;
+}
+
+.why-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.why-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+
+.why-icon.green {
+  background-color: #d8f5cd;
+}
+.why-icon.yellow {
+  background-color: #fff2cc;
+}
+.why-icon.teal {
+  background-color: #d5f5f3;
+}
+.why-icon.pink {
+  background-color: #ffe1df;
+}
+p {
+  color: #424153;
+}
+
+.why-center img {
+  width: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.why-footer {
+  margin-top: 3rem;
+}
+
+.why-button {
+  background-color: #ee6f4b;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.why-button:hover {
+  background-color: #d85e44;
+}
+
+.guarantee {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.payments img {
+  height: 24px;
+  filter: none;
+}
+
+.split-bowl {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+/* Shared bowl styles */
+.split-bowl .bowl {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Left half visible */
+.bowl-left {
+  clip-path: inset(0 0 0 50%);
+  left: 0;
+  transform: rotate(360deg) scaleX(-1) scaleY(-1);
+}
+
+/* Right half visible */
+.bowl-right {
+  clip-path: inset(0 50% 0 0);
+  right: 0;
+  transform: rotate(360deg) scaleX(-1) scaleY(-1);
+}
+
+.footer-bottom {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem; /* space between text and icons */
+  flex-wrap: wrap; /* keeps it responsive */
+}
+
+.guarantee {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
+
+.payments {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.payments img {
+  height: 24px;
+  filter: none;
+}

@@ -1,0 +1,48 @@
+.digestive-section {
+  background-color: #fff;
+  color: #161723;
+  padding: 5rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.digestive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  grid-gap: 4rem;
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+}
+
+.digestive-item.image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+.digestive-item.text h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #161723;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.digestive-item.text p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #424153;
+  max-width: 500px;
+}
+
+@media (max-width: 900px) {
+  .digestive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .digestive-item.text p {
+    max-width: 100%;
+  }
+}

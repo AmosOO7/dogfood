@@ -1,0 +1,99 @@
+.nutrition-section {
+  background-color: #fff;
+  padding: 5rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nutrition-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.nutrition-left {
+  flex: 1 1 480px;
+}
+
+.nutrition-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 1rem;
+}
+
+.nutrition-text {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.points-heading {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.nutrition-points {
+  margin-bottom: 2rem;
+}
+
+.point {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.percent {
+  color: #ee6f4b;
+  font-weight: 700;
+  font-size: 1.5rem;
+  min-width: 50px;
+}
+
+.point p {
+  color: #333;
+  line-height: 1.5;
+}
+
+.divider {
+  height: 1px;
+  background-color: #e3e3e8;
+  margin: 0.8rem 0;
+}
+
+.nutrition-button {
+  background-color: #ee6f4b;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nutrition-button:hover {
+  background-color: #d85e44;
+}
+
+.nutrition-right {
+  flex: 1 1 480px;
+  display: flex;
+  justify-content: center;
+}
+
+.nutrition-image {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+p {
+  color: #424153;
+}
